@@ -17,7 +17,7 @@ class Zombie (
 
     private val hitSound = addSound("zombie_hit")
 
-    private val kickSound = addSound("zombie_kick")
+    val kickSound = addSound("zombie_kick")
 
     private val portalSound = addSound("portal_sound")
 

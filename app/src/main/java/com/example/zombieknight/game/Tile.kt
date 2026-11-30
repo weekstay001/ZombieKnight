@@ -8,9 +8,13 @@ enum class Type {
     GROUND,
     LEFT_PLATFORM,
     CENTER_PLATFORM,
-    RIGHT_PLATFORM
+    RIGHT_PLATFORM,
+    RUBY_MAKER,
+    GREEN_PORTAL,
+    PURPLE_PORTAL,
+    PLAYER;
 
-
+    val isTile get() = this != EMPTY && ordinal <= RIGHT_PLATFORM.ordinal
 
 }
 
@@ -21,5 +25,8 @@ class Tile(pos: Vec2, val type: Type):
                  showTexture("")
                  setTopLeft(pos)
              }
+        companion object{
+            val SIZE = Vec2(32f, 32f)
+        }
 
 }

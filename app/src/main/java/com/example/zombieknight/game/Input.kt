@@ -17,32 +17,23 @@ class Input {
 
     private val pressed = mutableSetOf<Action>()
 
+    fun isPressed(action: Action) = action in held
+    fun justPressed(action:Action) = action in pressed
 
-}
+    fun pressAction(action:Action){
+        if (action !in held) pressed.add(action)
+        held.add(action)
 
-fun isPressed(){
+    }
 
-
-}
-
-fun justPressed(){
-
-
-}
-
-fun pressAction(){
+    fun releaseAction(action: Action) = held.remove(action)
 
 
+    fun releaseAll() = held.clear()
 
-}
 
-fun releaseAction(){
+    fun endTick() = pressed.clear()
+
 
 
 }
-
-fun endTick(){
-
-
-}
-
