@@ -126,5 +126,3 @@ class Zombie (
         const val RISE_TIME = 2
     }
 }
-
-//hi
